@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AndoTUBE</title>
+<meta name="description" content="Videos, Shorts und Kanäle in einer ruhigen Oberfläche.">
+<meta name="theme-color" content="#12110e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#faf8f3" media="(prefers-color-scheme: light)">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<script src="/theme.js"></script>
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt</a>
+<header id="top">
+  <a class="brand" href="/" aria-label="AndoTUBE Startseite"><img src="/icon.svg" alt="" width="30" height="30"><span>Ando<b>TUBE</b></span></a>
+  <form id="search" role="search" action="/results">
+    <input name="q" type="search" placeholder="Suchen oder YouTube-Link einfügen" aria-label="Suchen" autocomplete="off" enterkeyhint="search" maxlength="200" list="recent">
+    <datalist id="recent"></datalist>
+    <button type="submit" aria-label="Suche starten" data-icon="search"></button>
+  </form>
+</header>
+<nav id="nav" aria-label="Hauptmenü"></nav>
+<main id="main" tabindex="-1"></main>
+<section id="dock" hidden aria-label="Player">
+  <div id="frame"><div id="yt"></div></div>
+  <div id="mini-bar"><a id="mini-title" href="/"></a><button id="mini-close" aria-label="Player schließen" data-icon="close"></button></div>
+</section>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>AndoTUBE braucht JavaScript.</noscript>
+</body>
+</html>
